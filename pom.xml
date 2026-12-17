@@ -12,6 +12,14 @@
     <name>Restful Booker Automated Regression Test Suite</name>
     <description>Java, Maven, JUnit 5 ve Rest Assured kullanarak hazirlanmis servis otomatik regresyon testi projesi.</description>
 
+    <developers>
+        <developer>
+            <id>24118016</id>
+            <name>Nurullah Efe Ekinci</name>
+            <email>nefekinci@gmail.com</email>
+        </developer>
+    </developers>
+
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>

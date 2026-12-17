@@ -1,6 +1,10 @@
 # Restful-Booker Otomatik Servis Regresyon Testi Projesi
 
-**Yazılım Test Mühendisliği Proje Ödevi** kapsamında **Java 17**, **Maven**, **JUnit 5** ve **Rest Assured** kullanılarak hazırlanmış otomatik REST API regresyon testi projesi ve **Yapay Zeka Destekli Yazılım Test Mühendisliği** sunumu.
+> **Öğrenci:** Nurullah Efe Ekinci  
+> **Öğrenci No:** 24118016  
+> **Ders:** Yazılım Test Mühendisliği Proje Ödevi  
+
+**Java 17**, **Maven**, **JUnit 5** ve **Rest Assured** kullanılarak hazırlanmış otomatik REST API regresyon testi projesi ve **Yapay Zeka Destekli Yazılım Test Mühendisliği** sunumu.
 
 ---
 
@@ -26,8 +30,7 @@ restful-booker-regression-tests/
 ├── pom.xml                                        # Maven bağımlılıkları ve Surefire yapılandırması
 ├── README.md
 ├── presentation/
-│   ├── Yapay_Zeka_Destekli_Yazilim_Test_Muhendisligi.pptx   # Ana sunum dosyası
-│   └── SUNUM_VE_DEMO_REHBERI.md                             # Slayt + canlı demo konuşma notları
+│   └── Yapay_Zeka_Destekli_Yazilim_Test_Muhendisligi.pptx   # Sunum dosyası
 └── src/test/
     ├── resources/
     │   └── config.properties                      # Base URL, SLA süresi ve test kimlik bilgileri
